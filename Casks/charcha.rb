@@ -14,5 +14,5 @@ cask "charcha" do
 
   depends_on :macos
 
-  binary "mytool"
+  binary "charcha"
 end
